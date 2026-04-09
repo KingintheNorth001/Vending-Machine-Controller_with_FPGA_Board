@@ -1,6 +1,7 @@
 🥤 Vending Machine Controller with Exact Change (FSM-Based)
 📌 Overview
-<img width="400" height="500" alt="FSM-based vending machine controller design" src="https://github.com/user-attachments/assets/0f8d93ac-a72b-4163-9477-64d0d835fb8d" />
+![Project_poster_page-0001](https://github.com/user-attachments/assets/0701ffd9-3c0f-43f9-8f98-b3672957da02)
+
 
 
 This project implements a Finite State Machine (FSM)-based Vending Machine Controller using digital design principles. The system simulates a real-life vending machine capable of handling coin inputs, managing inventory, dispensing products, and returning exact change using the minimum number of coins.
